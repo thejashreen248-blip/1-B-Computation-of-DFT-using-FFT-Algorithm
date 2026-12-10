@@ -21,5 +21,6 @@ PC installed with SCILAB
 
 
 ## RESULT:
+<img width="1342" height="458" alt="image" src="https://github.com/user-attachments/assets/d69e9127-d912-45b5-bf5d-2d53cbfd1cf8" />
 Thus,  DFT using FFT-ALGORITHM for two given sequences were performed and its result was verified.
 
